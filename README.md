@@ -2,7 +2,7 @@
 
 | **Name:** | G S Deepesh | **Reg. No.:** | 26018103 |
 |---|---|---|---|
-| **Date:** | 03/12/2026 | **Batch / Section:** | 19EE305 |
+| **Date:** | 03/12/2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
@@ -60,7 +60,7 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier with filter
 
-<img width="1280" height="623" alt="image" src="https://github.com/user-attachments/assets/da87b7e5-1a8a-456a-b643-ed585a096965" />
+<img width="1600" height="870" alt="WhatsApp Image 2026-12-04 at 3 56 34 PM" src="https://github.com/user-attachments/assets/d27b5726-bfe0-46fe-b9a0-a3df5bb60bfa" />
 
 
 **Figure 2:** Half wave rectifier with filter
